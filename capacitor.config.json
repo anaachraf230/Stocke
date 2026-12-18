@@ -1,0 +1,7 @@
+{
+  "appId": "org.mystock.mystock",
+  "appName": "MY STOCK",
+  "webDir": "www",
+  "backgroundColor": "#0F2747",
+  "server": { "androidScheme": "https" }
+}
